@@ -1,0 +1,26 @@
+{
+  "username": "avinashbadgu",
+  "name": "Avinash Badgu",
+  "accent": "#d7ff3c",
+  "roles": ["Software Engineer", "Python Backends", "AI Applications"],
+  "chips": ["@avinashbadgu", "Pune, India"],
+  "headlines": [
+    "I build Python backends and AI applications.",
+    "Model outputs linked to source evidence.",
+    "When to retry, when to abstain, what to validate."
+  ],
+  "about": "I build APIs and AI applications around document extraction, retrieval, evaluation, and structured data workflows. My projects connect model outputs to source evidence, validation rules, and human review.",
+  "now": "field-level confidence and source provenance, from PDF extraction through MCP tools.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/avinashbadgu", "url": "https://www.linkedin.com/in/avinashbadgu/"},
+    {"kind": "github", "label": "All repositories", "handle": "avinashbadgu", "url": "https://github.com/avinashbadgu?tab=repositories"}
+  ],
+  "work_subtitle": "document AI, RAG, evaluation, workflows",
+  "projects": [
+    {"repo": "doc-intel-agent", "description": "Document extraction with validation, confidence scores, and human review.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "support-deflection-assistant", "description": "RAG support assistant with hybrid retrieval, reranking, and abstention.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "llm-trace-eval", "description": "LLM trace collection and background evaluation with a React dashboard.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "care-coordination-platform", "description": "Typed care timelines, medication reminders, and rule-based escalations.", "language": "Python", "language_color": "#3572A5"}
+  ],
+  "tools": ["py", "fastapi", "postgres", "sqlite", "redis", "docker", "ts", "js", "react", "nextjs", "tailwind", "git"]
+}

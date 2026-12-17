@@ -1,16 +1,41 @@
-# Hi, I'm Avinash Badgu
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Avinash Badgu. Software Engineer / Python Backends / AI Applications.">
+</p>
 
-**Software Engineer | Python Backends & AI Applications**
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="I build Python backends and AI applications. Model outputs linked to source evidence. When to retry, when to abstain, what to validate. I build APIs and AI applications around document extraction, retrieval, evaluation, and structured data workflows. My projects connect model outputs to source evidence, validation rules, and human review. Right now: field-level confidence and source provenance, from PDF extraction through MCP tools.">
+</p>
 
-I build APIs and AI applications around document extraction, retrieval, evaluation, and structured data workflows.
+<p align="center">
+  <a href="https://www.linkedin.com/in/avinashbadgu/"><img src="assets/link-1.svg" width="48%" alt="LinkedIn in/avinashbadgu"></a>
+  <a href="https://github.com/avinashbadgu?tab=repositories"><img src="assets/link-2.svg" width="48%" alt="All repositories avinashbadgu"></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/avinashbadgu/) · [GitHub](https://github.com/avinashbadgu) · Pune, India
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
-## About Me
+<p align="center">
+  <a href="https://github.com/avinashbadgu/doc-intel-agent"><img src="assets/project-1.svg" width="49%" alt="doc-intel-agent: Document extraction with validation, confidence scores, and human review."></a>
+  <a href="https://github.com/avinashbadgu/support-deflection-assistant"><img src="assets/project-2.svg" width="49%" alt="support-deflection-assistant: RAG support assistant with hybrid retrieval, reranking, and abstention."></a>
+  <a href="https://github.com/avinashbadgu/llm-trace-eval"><img src="assets/project-3.svg" width="49%" alt="llm-trace-eval: LLM trace collection and background evaluation with a React dashboard."></a>
+  <a href="https://github.com/avinashbadgu/care-coordination-platform"><img src="assets/project-4.svg" width="49%" alt="care-coordination-platform: Typed care timelines, medication reminders, and rule-based escalations."></a>
+</p>
 
-My projects connect model outputs to source evidence, validation rules, and human review. I work primarily with Python and FastAPI, with relational databases, background workers, and React or Next.js interfaces.
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, fastapi, postgres, sqlite, redis, docker, ts, js, react, nextjs, tailwind, git">
+</p>
 
-I'm interested in the engineering decisions behind AI features: when to retry, when to abstain, what to validate, and how to inspect failures.
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="avinashbadgu's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, busiest month, active weeks, repos, best streak and top languages. Updated daily.">
+</p>
+
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of avinashbadgu's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>
+
+<details>
+<summary><b>Project details, source links and tech stack</b></summary>
 
 ## What I Build
 
@@ -97,3 +122,5 @@ A research application combining market-data providers, structured company analy
 - Evaluating extraction validation and review thresholds with reproducible offline fixtures.
 - Comparing retrieval, reranking, and abstention behavior in documentation-based RAG applications.
 
+
+</details>
